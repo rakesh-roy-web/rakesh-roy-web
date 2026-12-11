@@ -4,7 +4,7 @@
 Hi! I'm Rakesh, an IT student with a passion for building dynamic, scalable, and user-friendly software solutions.
 
 - 🌱 I’m currently learning advanced software development and database management
-- 💬 Ask me about Python, Java, C++, and MySQL
+- 💬 Ask me about Python, Java and MySQL
 - 📫 Reach me at: **iamrakeshroy55@gmail.com**
 - ⚡ Fun fact: I love turning coffee ☕ into clean, reliable code 💡
 
